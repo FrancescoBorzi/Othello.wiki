@@ -26,3 +26,16 @@ https://docs.angularjs.org/guide/services
 > AngularJS services are substitutable objects that are wired together using dependency injection (DI). You can use services to organize and share code across your app.
 
 - [Wrap several functions into Services](https://github.com/ShinDarth/Othello/commit/cdbe90081f4b462f70b2d61ad887c0e23cfa62bf)
+
+### Use ES6 modules and WebPack
+
+- [Use webpack to handle es6 modules](https://github.com/ShinDarth/Othello/commit/2236a551dd179dbe6c276e32b9a6a1bf46de802d)
+
+### TypeScript
+
+https://www.typescriptlang.org/
+
+- [Configure the TypeScript compiler with WebPack](https://github.com/ShinDarth/Othello/commit/9d893faa9ece214eb4ea9c514b8bc52bec2ae913)
+- [Add DefinitelyTyped AngularJS definitions](https://github.com/ShinDarth/Othello/commit/2fc794f5bbb60af373ab35d052ed82b463a3076e) (see http://definitelytyped.org)
+- [Use angular-ts-decorators to make the code style similar to Angular 2+](https://github.com/ShinDarth/Othello/commit/e6b7963828d2a624937c0b0055c0dc95c4fad07e) (see https://www.npmjs.com/package/angular-ts-decorators)
+- [Rename files using the new Angular 2+ conventions](https://github.com/ShinDarth/Othello/commit/6f73d4cb5a26cef6ff0808c613567e4f0b2a7a4d)
