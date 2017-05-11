@@ -18,6 +18,7 @@ From [Upgrading from AngularJS to Angular tutorial](https://angular.io/docs/ts/l
 - [Wrap the Othello into one root Component](https://github.com/ShinDarth/Othello/commit/ed5bd683063519a267f00a9c1b2608ab4383b20a)
 - [Move start/restart button code into its own component](https://github.com/ShinDarth/Othello/commit/5ac200f7313ea1368bfd88eece65354cdef937f4)
 - [Move board in its own component](https://github.com/ShinDarth/Othello/commit/337a643d3d0fe5f2fe40d8594e88915e4af121c8)
+- [Move player score indicators in its own component](https://github.com/ShinDarth/Othello/commit/aec9c6b1e842df91b1014707c394bf83cbf5e80a)
 
 ### Move some logic into AngularJS services
 
