@@ -1,1 +1,1 @@
-Welcome to the Othello wiki!
+Check the [Refactoring steps page](https://github.com/ShinDarth/Othello/wiki/Refactoring-steps) to see what I did here.
