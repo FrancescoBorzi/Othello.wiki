@@ -40,3 +40,19 @@ https://www.typescriptlang.org/
 - [Add DefinitelyTyped AngularJS definitions](https://github.com/ShinDarth/Othello/commit/2fc794f5bbb60af373ab35d052ed82b463a3076e) (see http://definitelytyped.org)
 - [Use angular-ts-decorators to make the code style similar to Angular 2+](https://github.com/ShinDarth/Othello/commit/e6b7963828d2a624937c0b0055c0dc95c4fad07e) (see https://www.npmjs.com/package/angular-ts-decorators)
 - [Rename files using the new Angular 2+ conventions](https://github.com/ShinDarth/Othello/commit/6f73d4cb5a26cef6ff0808c613567e4f0b2a7a4d)
+
+### Conclusion & Migration to Angular 4
+
+With all those refactoring steps, my AngularJS application literally looked like an Angular 2+ app.
+
+Proof of that and most important thing: it was very easy to actually migrate it to the newest Angular version (currently Angular 4), something that I did inside a new, separate repository called [ng-Othello](https://github.com/ShinDarth/ng-Othello).
+
+What I did to actually migrate it to the new Angular framework was simply:
+
+- Creating a new empty Angular 4 application using [Angular CLI](https://github.com/angular/angular-cli)
+
+- Copy the AngularJS 1.x source code. Well, you can see the commit [here](https://github.com/ShinDarth/ng-Othello/commit/1111228a1f862cd0b34ac3147154f2ffcd45a651) but there is actually nothing to see. I literally copied and paste it so far. No edits here, **at this step the app is not working yet**.
+
+- Then finally... I [**adapted the sources to make it work with the new Angular framework**](https://github.com/ShinDarth/ng-Othello/commit/2826041135b555733debd03c671dbc3303fcdaa1). 
+
+Yes, that one is the real commit diff of the transition from AngularJS 1.x and Angular 2+. Mostly it's just renaming of system directories (like ``ng-class`` to ``[ngClass]`` and stuff like that), changing the decorator imports (replacing the ``angular-ts-decorators`` with the ``@angular/core``) and a bunch of other little stuff.
