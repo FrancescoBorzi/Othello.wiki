@@ -40,6 +40,7 @@ https://www.typescriptlang.org/
 - [Add DefinitelyTyped AngularJS definitions](https://github.com/ShinDarth/Othello/commit/2fc794f5bbb60af373ab35d052ed82b463a3076e) (see http://definitelytyped.org)
 - [Use angular-ts-decorators to make the code style similar to Angular 2+](https://github.com/ShinDarth/Othello/commit/e6b7963828d2a624937c0b0055c0dc95c4fad07e) (see https://www.npmjs.com/package/angular-ts-decorators)
 - [Rename files using the new Angular 2+ conventions](https://github.com/ShinDarth/Othello/commit/6f73d4cb5a26cef6ff0808c613567e4f0b2a7a4d)
+[hr]
 
 ### Conclusion & Migration to Angular 4
 
